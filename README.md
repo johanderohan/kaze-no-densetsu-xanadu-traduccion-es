@@ -2,6 +2,8 @@
 
 [![Invítame a un café en Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/johanderohan)
 
+Ficha del proyecto, capturas y más traducciones al castellano en **[Parches en Castellano](https://parchesencastellano.com/traducciones/pc-engine-cd/kaze-no-densetsu-xanadu)**.
+
 **[Descargar el parche v1.0](https://github.com/johanderohan/kaze-no-densetsu-xanadu-traduccion-es/releases/tag/v1.0)** · PC Engine Super CD-ROM² · En revisión
 
 Traducción del japonés al castellano de España de *Kaze no Densetsu Xanadu* (*The Legend of Xanadu*), el juego de acción y rol de Nihon Falcom de 1994.
